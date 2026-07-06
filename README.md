@@ -176,6 +176,4 @@ This project is a solid baseline for further study rather than just a build to e
 ## Author
 
 **Mandeep Kafle**
-📧 mangimandip@gmail.com · 🔗 [LinkedIn](www.linkedin.com/in/mandeepkafle022
-
-) · 💻 [GitHub](https://github.com/Mandeep21ss)
+📧 mangimandip@gmail.com ·(www.linkedin.com/in/mandeepkafle022) · 💻 [GitHub](https://github.com/Mandeep21ss)
